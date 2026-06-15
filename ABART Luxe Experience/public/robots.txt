@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abart-beyond-expectations.lovable.app/sitemap.xml
